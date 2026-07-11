@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    background-color: #F5F5F7;
+}
+
+.nav img {
+    width: 120px;
+    height: 80px;
+}
+
+.nav {
+    margin: 10px;
+    padding: 10px;
+    display: flex;
+    position: relative;
+    top: 15px;
+    overflow: hidden;
+}
+
+.main-text h1 {
+    position: relative;
+    left: 370px;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    /* color: #b10210; */
+    color: #af0a02;
+    font-size: 40px;
+}
+
+.main-text img {
+    position: relative;
+    top: 30px;
+
+}
+
+.main-text h3 {
+    position: relative;
+    left: 1270px;
+    bottom: 200px;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 18px;
+    color: #b10210;
+}
+
+.main-h1{
+    position: relative;
+    top: 40px;
+}
+
+.main-text{
+    position: relative;
+    bottom: 40px;
+}
+
+.light{
+    color: #666666;
+    position: relative;
+    left: 160px;
+}
+
+.last{
+    color: #af0a02;
+}
+
+.sec-text p{
+    position: absolute;
+    left: 675px;
+    top: 250px;
+    font-size: 12px;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: lighter;
+    font-style: normal;
+    color: #af0a02;
+}
+
+.images img{
+    height: 220px;
+    position: relative;
+    top: 30px;
+    left: 665px;
+    border-radius: 15px;
+}
+
+.images{
+    display: flex;
+    gap: 10px;
+}
+
+.left h2{
+    color: #af0a02;
+    position: absolute;
+    bottom: 180px;
+    left: 10px;
+    text-decoration: underline;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.footer h1{
+    position: absolute;
+    top: 87%;
+    left: 40%;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 40px;
+    color: #af0a02;
+}
+
+.footer span{
+    color: #666666;
+}
+
+.footer p{
+    position: absolute;
+    top: 103%;
+    left: 40%;
+    font-size: 13px;
+        color: #666666;
+        font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+
+}
